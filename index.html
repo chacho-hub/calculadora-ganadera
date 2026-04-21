@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Calculadora Ganadera Inteligente</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<h1>🐄 Calculadora Ganadera Inteligente</h1>
+
+<!-- ===== VACAS ===== -->
+<div class="card">
+  <h2>🐄 Vacas</h2>
+  <input type="number" id="vacasCantidad" placeholder="Cantidad">
+  <input type="number" id="vacasPrecio" placeholder="Precio por vaca">
+  <input type="number" id="vacasCosto" placeholder="Costo total">
+  <button onclick="calcular('vacas')">Calcular</button>
+  <p id="vacasResultado"></p>
+</div>
+
+<!-- ===== CERDOS ===== -->
+<div class="card">
+  <h2>🐖 Cerdos</h2>
+  <input type="number" id="cerdosCantidad" placeholder="Cantidad">
+  <input type="number" id="cerdosPrecio" placeholder="Precio por cerdo">
+  <input type="number" id="cerdosCosto" placeholder="Costo total">
+  <button onclick="calcular('cerdos')">Calcular</button>
+  <p id="cerdosResultado"></p>
+</div>
+
+<!-- ===== GALLINAS ===== -->
+<div class="card">
+  <h2>🐔 Gallinas</h2>
+  <input type="number" id="gallinasCantidad" placeholder="Cantidad">
+  <input type="number" id="gallinasPrecio" placeholder="Precio por gallina">
+  <input type="number" id="gallinasCosto" placeholder="Costo total">
+  <button onclick="calcular('gallinas')">Calcular</button>
+  <p id="gallinasResultado"></p>
+</div>
+
+<!-- ===== CHATBOT ===== -->
+<div id="chatbot">
+  <h3>Asistente Ganadero 🤖</h3>
+
+  <div id="chat"></div>
+
+  <input 
+    type="text" 
+    id="inputChat" 
+    placeholder="Pregunta algo..." 
+    onkeypress="if(event.key==='Enter') enviarMensaje()"
+  >
+
+  <button onclick="enviarMensaje()">Enviar</button>
+</div>
+
+<script src="ia.js"></script>
+<script src="calculos.js"></script>
+
+</body>
+</html>
